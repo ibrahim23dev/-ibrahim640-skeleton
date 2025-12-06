@@ -1,0 +1,30 @@
+{
+  "name": "@ibrahim640/skeleton",
+  "version": "1.0.2",
+  "description": "Lightweight, customizable skeleton loader for React & Next.js (TypeScript + Shimmer + Tailwind-ready)",
+  "author": "Md Ibrahim",
+  "license": "MIT",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+
+  "scripts": {
+    "clean": "rimraf dist",
+    "build": "npm run clean && tsup src/components/index.tsx --format cjs,esm --dts --out-dir dist --minify",
+    "prepare": "npm run build",
+    "lint": "echo \"No linter configured\"",
+    "test": "echo \"No tests configured\""
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "rimraf": "^4.0.0",
+    "tsup": "^6.6.0",
+    "typescript": "^5.1.6"
+  }
+}
